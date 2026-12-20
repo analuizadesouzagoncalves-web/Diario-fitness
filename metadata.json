@@ -1,0 +1,6 @@
+{
+  "name": "Florescer — Diário Fitness",
+  "description": "Diário pessoal de atividades físicas com registro de corrida e caminhada por GPS, musculação com 204 exercícios, exportação em PDF e jardim em pixel art.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}

@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #FFFBFD;
+  --color-surface: #FFFFFF;
+  --color-blush-soft: #FDF3F7;
+  --color-blush-tint: #FBE6EE;
+  --color-blush: #E48BAE;
+  --color-rose-primary: #C95B84;
+  --color-rose-hover: #B1466F;
+
+  --color-lilac-soft: #F6F2FD;
+  --color-lilac-tint: #EAE2FA;
+  --color-lilac: #A990DE;
+  --color-lilac-primary: #7C5DB8;
+
+  --color-sage-soft: #EFF7F2;
+  --color-sage: #5E9174;
+
+  --color-ink: #3B2D39;
+  --color-ink-muted: #6E5D6B;
+  --color-line: #EFE3EA;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: #F6F2FD;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
